@@ -1136,7 +1136,7 @@ h2.section-heading {
   white-space: nowrap;
 }
 .pub-status.accepted { background: #e3f1e6; color: #2e6b3a; }
-.pub-status.under_review { background: #fdf0dc; color: #8a5c00; }
+.pub-status.under_review { background: #dff0e3; color: #1f6b3a; }
 .pub-authors {
   margin: 5px 0 2px;
   font-size: calc(13px * var(--font-scale));
