@@ -211,20 +211,50 @@
              Where * indicates the corresponding author, and † indicates equal contribution.
              </p>
           <div class="tag-filter" id="tagFilter">
-            <button class="tag-btn active" data-tag="all">All</button>
-            <button class="tag-btn" data-tag="perception">Multimodal Perception</button>
-            <button class="tag-btn" data-tag="representation">Multimodal Representation</button>
-            <button class="tag-btn" data-tag="embodied">Embodied &amp; Spatial Intelligence</button>
-            <button class="tag-btn" data-tag="physical">Physical Intelligence</button>
+            <button class="tag-btn active" data-tag="all" data-desc="">All</button>
+            <button class="tag-btn" data-tag="perception" data-desc="Sensing the physical world.">Multimodal Perception</button>
+            <button class="tag-btn" data-tag="representation" data-desc="Representing the physical world.">Multimodal Representation</button>
+            <button class="tag-btn" data-tag="embodied" data-desc="Changing the physical world.">Embodied &amp; Spatial Intelligence</button>
+            <button class="tag-btn" data-tag="physical" data-desc="Simulating the physical world.">Physical Intelligence</button>
           </div>
           <div class="pub-sort">
             <button id="yearSortBtn" type="button" class="sort-btn" data-dir="desc"
                     title="Sort publications by year">Year ↓</button>
           </div>
-    <div class="pub-group" data-group="perception">
-      <h3 class="pub-group-title">Multimodal Perception</h3>
-      <p class="pub-group-desc">Sensing the physical world.</p>
-      <table class="publications-table" style="width:100%;border:0px;border-spacing:0 16px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <p id="pubDesc" class="pub-group-desc" style="display:none"></p>
+          <table class="publications-table" style="width:100%;border:0px;border-spacing:0 16px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr id="pub-chi2027-beyondmic" class="pub-featured" data-tags="representation" data-year="2027" data-paper="chi2027-beyondmic" style="background-color: lightyellow;">
+            <td class="pub-figure" style="padding:18px;width:27%;vertical-align:middle">
+              <img class="pub-thumb" src="images/paper/chi2027-beyondmic.png" width="190"
+                   alt="Teaser figure placeholder for CHI 2027" loading="lazy">
+            </td>
+            <td style="padding:18px;width:73%;vertical-align:middle">
+              <div class="pub-tags"><span class="pub-topic">Speech Recovery</span></div>
+              <papertitle>Beyond the Microphone: Noise-Resilient Speech Interaction Through Smartphone Accelerometers</papertitle>
+              <div class="pub-authors"><strong>Guodong Liu</strong>, Lei Wang<sup>*</sup>, Qianran Qiao,  Haipeng Dai<sup>*</sup>, He Huang, Guihai Chen</div>
+              <br>
+              <em><strong>CHI 2027</strong></em>
+              <br>
+              <span class="pub-meta"><span class="pub-role">First Author</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, CORE A*</span></span>
+              
+            </td>
+          </tr>
+          <tr id="pub-tmc2027-vibmic" data-tags="representation" data-year="2027" data-paper="tmc2027-vibmic">
+            <td class="pub-figure" style="padding:12px;width:27%;vertical-align:middle">
+              <img class="pub-thumb" src="images/paper/tmc2027-vibmic.png" width="155"
+                   alt="Teaser figure placeholder for IEEE TMC 2027" loading="lazy">
+            </td>
+            <td style="padding:12px;width:73%;vertical-align:middle">
+              <div class="pub-tags"><span class="pub-topic">Speech Recovery</span><span class="pub-status under_review">Under Review</span></div>
+              <papertitle>A Vibration-Driven Noise-Immunity Speech Microphone</papertitle>
+              <div class="pub-authors"><strong>Guodong Liu</strong>, Lei Wang<sup>*</sup>, Qianran Qiao, Wenhao Zhang, Haipeng Dai<sup>*</sup>, He Huang, Guihai Chen</div>
+              <br>
+              <em><strong>IEEE Transactions on Mobile Computing (TMC) 2027</strong></em>
+              <br>
+              <span class="pub-meta"><span class="pub-role">First Author</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, JCR Q1</span></span>
+              
+            </td>
+          </tr>
           <tr id="pub-mobicom2027-e2e" data-tags="perception" data-year="2027" data-paper="mobicom2027-e2e">
             <td class="pub-figure" style="padding:12px;width:27%;vertical-align:middle">
               <img class="pub-thumb" src="images/paper/mobicom2027-e2e.png" width="155"
@@ -304,6 +334,22 @@
               
             </td>
           </tr>
+          <tr id="pub-mobicom2027-inheart" class="pub-featured" data-tags="embodied" data-year="2027" data-paper="mobicom2027-inheart" style="background-color: lightyellow;">
+            <td class="pub-figure" style="padding:18px;width:27%;vertical-align:middle">
+              <img class="pub-thumb" src="images/paper/mobicom2027-inheart.png" width="190"
+                   alt="Teaser figure placeholder for MobiCom 2027" loading="lazy">
+            </td>
+            <td style="padding:18px;width:73%;vertical-align:middle">
+              <div class="pub-tags"><span class="pub-topic">3D Reconstruction · AI for Medicine</span><span class="pub-status under_review">Under Review</span></div>
+              <a href="https://arxiv.org/pdf/2612.21996" target="_blank" rel="noopener"><papertitle>Exploring 3D Cardiac Anatomy Reconstruction from Smartphone Inertial Sensing</papertitle></a>
+              <div class="pub-authors">Lei Wang, <strong>Guodong Liu</strong>, Yuanjing Luo, Haipeng Dai, Wei Wang, Weichun Qian, He Huang<sup>*</sup></div>
+              <br>
+              <em><strong>MobiCom 2027</strong></em>
+              <br>
+              <span class="pub-meta"><span class="pub-role">Second Author (Student First Author)</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, CORE A*</span></span>
+              
+            </td>
+          </tr>
           <tr id="pub-imwut2027-acc2pcg" data-tags="perception" data-year="2027" data-paper="imwut2027-acc2pcg">
             <td class="pub-figure" style="padding:12px;width:27%;vertical-align:middle">
               <img class="pub-thumb" src="images/paper/imwut2027-acc2pcg.png" width="155"
@@ -380,6 +426,22 @@
               <em><strong>Applied Sciences 2026</strong></em>
               <br>
               <span class="pub-meta"><span class="pub-note">JCR Q2</span></span>
+              
+            </td>
+          </tr>
+          <tr id="pub-mobicom2026-accspeech" class="pub-featured" data-tags="representation" data-year="2026" data-paper="mobicom2026-accspeech" style="background-color: lightyellow;">
+            <td class="pub-figure" style="padding:18px;width:27%;vertical-align:middle">
+              <img class="pub-thumb" src="images/paper/mobicom2026-accspeech.png" width="190"
+                   alt="Teaser figure placeholder for MobiCom 2026" loading="lazy">
+            </td>
+            <td style="padding:18px;width:73%;vertical-align:middle">
+              <div class="pub-tags"><span class="pub-topic">Speech Recovery</span></div>
+              <a href="https://dl.acm.org/doi/abs/10.1145/3795866.3844493" target="_blank" rel="noopener"><papertitle>General Speech Reconstruction for Voice Calls Using Smartphone's Built-in Accelerometer</papertitle></a>
+              <div class="pub-authors"><strong>Guodong Liu</strong>, Lei Wang<sup>*</sup>, Xingwei Wang, Qianran Qiao, Cheng Peng, Jie Xiong, Haipeng Dai<sup>*</sup>, Guihai Chen</div>
+              <br>
+              <em><strong>MobiCom 2026</strong></em>
+              <br>
+              <span class="pub-meta"><span class="pub-role">First Author</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, CORE A*, Acceptance Rate: 14%</span></span>
               
             </td>
           </tr>
@@ -463,123 +525,18 @@
               
             </td>
           </tr>
-      </tbody></table>
-    </div>
-    <div class="pub-group" data-group="representation">
-      <h3 class="pub-group-title">Multimodal Representation</h3>
-      <p class="pub-group-desc">Representing the physical world.</p>
-      <table class="publications-table" style="width:100%;border:0px;border-spacing:0 16px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr id="pub-chi2027-beyondmic" class="pub-featured" data-tags="representation" data-year="2027" data-paper="chi2027-beyondmic" style="background-color: lightyellow;">
-            <td class="pub-figure" style="padding:18px;width:27%;vertical-align:middle">
-              <img class="pub-thumb" src="images/paper/chi2027-beyondmic.png" width="190"
-                   alt="Teaser figure placeholder for CHI 2027" loading="lazy">
-            </td>
-            <td style="padding:18px;width:73%;vertical-align:middle">
-              <div class="pub-tags"><span class="pub-topic">Speech Recovery</span></div>
-              <papertitle>Beyond the Microphone: Noise-Resilient Speech Interaction Through Smartphone Accelerometers</papertitle>
-              <div class="pub-authors"><strong>Guodong Liu</strong>, Lei Wang<sup>*</sup>, Qianran Qiao,  Haipeng Dai<sup>*</sup>, He Huang, Guihai Chen</div>
-              <br>
-              <em><strong>CHI 2027</strong></em>
-              <br>
-              <span class="pub-meta"><span class="pub-role">First Author</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, CORE A*</span></span>
-              
-            </td>
-          </tr>
-          <tr id="pub-tmc2027-vibmic" data-tags="representation" data-year="2027" data-paper="tmc2027-vibmic">
-            <td class="pub-figure" style="padding:12px;width:27%;vertical-align:middle">
-              <img class="pub-thumb" src="images/paper/tmc2027-vibmic.png" width="155"
-                   alt="Teaser figure placeholder for IEEE TMC 2027" loading="lazy">
-            </td>
-            <td style="padding:12px;width:73%;vertical-align:middle">
-              <div class="pub-tags"><span class="pub-topic">Speech Recovery</span><span class="pub-status under_review">Under Review</span></div>
-              <papertitle>A Vibration-Driven Noise-Immunity Speech Microphone</papertitle>
-              <div class="pub-authors"><strong>Guodong Liu</strong>, Lei Wang<sup>*</sup>, Qianran Qiao, Wenhao Zhang, Haipeng Dai<sup>*</sup>, He Huang, Guihai Chen</div>
-              <br>
-              <em><strong>IEEE Transactions on Mobile Computing (TMC) 2027</strong></em>
-              <br>
-              <span class="pub-meta"><span class="pub-role">First Author</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, JCR Q1</span></span>
-              
-            </td>
-          </tr>
-          <tr id="pub-mobicom2026-accspeech" class="pub-featured" data-tags="representation" data-year="2026" data-paper="mobicom2026-accspeech" style="background-color: lightyellow;">
-            <td class="pub-figure" style="padding:18px;width:27%;vertical-align:middle">
-              <img class="pub-thumb" src="images/paper/mobicom2026-accspeech.png" width="190"
-                   alt="Teaser figure placeholder for MobiCom 2026" loading="lazy">
-            </td>
-            <td style="padding:18px;width:73%;vertical-align:middle">
-              <div class="pub-tags"><span class="pub-topic">Speech Recovery</span></div>
-              <a href="https://dl.acm.org/doi/abs/10.1145/3795866.3844493" target="_blank" rel="noopener"><papertitle>General Speech Reconstruction for Voice Calls Using Smartphone's Built-in Accelerometer</papertitle></a>
-              <div class="pub-authors"><strong>Guodong Liu</strong>, Lei Wang<sup>*</sup>, Xingwei Wang, Qianran Qiao, Cheng Peng, Jie Xiong, Haipeng Dai<sup>*</sup>, Guihai Chen</div>
-              <br>
-              <em><strong>MobiCom 2026</strong></em>
-              <br>
-              <span class="pub-meta"><span class="pub-role">First Author</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, CORE A*, Acceptance Rate: 14%</span></span>
-              
-            </td>
-          </tr>
-      </tbody></table>
-    </div>
-    <div class="pub-group" data-group="embodied">
-      <h3 class="pub-group-title">Embodied &amp; Spatial Intelligence</h3>
-      <p class="pub-group-desc">Changing the physical world.</p>
-      <table class="publications-table" style="width:100%;border:0px;border-spacing:0 16px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr id="pub-mobicom2027-inheart" class="pub-featured" data-tags="embodied" data-year="2027" data-paper="mobicom2027-inheart" style="background-color: lightyellow;">
-            <td class="pub-figure" style="padding:18px;width:27%;vertical-align:middle">
-              <img class="pub-thumb" src="images/paper/mobicom2027-inheart.png" width="190"
-                   alt="Teaser figure placeholder for MobiCom 2027" loading="lazy">
-            </td>
-            <td style="padding:18px;width:73%;vertical-align:middle">
-              <div class="pub-tags"><span class="pub-topic">3D Reconstruction · AI for Medicine</span><span class="pub-status under_review">Under Review</span></div>
-              <a href="https://arxiv.org/pdf/2612.21996" target="_blank" rel="noopener"><papertitle>Exploring 3D Cardiac Anatomy Reconstruction from Smartphone Inertial Sensing</papertitle></a>
-              <div class="pub-authors">Lei Wang, <strong>Guodong Liu</strong>, Yuanjing Luo, Haipeng Dai, Wei Wang, Weichun Qian, He Huang<sup>*</sup></div>
-              <br>
-              <em><strong>MobiCom 2027</strong></em>
-              <br>
-              <span class="pub-meta"><span class="pub-role">Second Author (Student First Author)</span> &nbsp;&middot;&nbsp; <span class="pub-note">CCF-A, CORE A*</span></span>
-              
-            </td>
-          </tr>
-          <tr id="pub-tmc2026-magnetact-embodied" data-tags="perception,embodied" data-year="2026" data-paper="tmc2026-magnetact">
-            <td class="pub-figure" style="padding:12px;width:27%;vertical-align:middle">
-              <img class="pub-thumb" src="images/paper/tmc2026-magnetact.png" width="155"
-                   alt="Teaser figure placeholder for IEEE TMC 2026" loading="lazy">
-            </td>
-            <td style="padding:12px;width:73%;vertical-align:middle">
-              <div class="pub-tags"><span class="pub-topic">Multimodal Sensing</span><span class="pub-status under_review">Under Review</span></div>
-              <papertitle>MagneTact: Enhancing IMU-Based Tactile Sensing with Deformation-Induced Magnetic Signals</papertitle>
-              <div class="pub-authors">Dongxu Liu, Wen Cheng, Yachen Zhong, Haohan Wang, Mingzhi Pang, <strong>Guodong Liu</strong>, Lei Wang, Haipeng Dai, Wei Wang<sup>*</sup></div>
-              <br>
-              <em><strong>IEEE Transactions on Mobile Computing (TMC) 2026</strong></em>
-              <br>
-              <span class="pub-meta"><span class="pub-note">CCF-A, JCR Q1</span></span>
-              
-            </td>
-          </tr>
-      </tbody></table>
-    </div>
-    <div class="pub-group" data-group="physical">
-      <h3 class="pub-group-title">Physical Intelligence</h3>
-      <p class="pub-group-desc">Simulating the physical world.</p>
-      <p class="pub-empty">Selected papers are under review.</p>
-    </div>
+          </tbody></table>
         </section>
 
         <script>
-          // Publication counts per research direction (All counts unique papers).
+          // Publication counts per research direction.
           document.addEventListener('DOMContentLoaded', function() {
-            const groups = document.querySelectorAll('.pub-group');
-            const seen = new Set();
-            groups.forEach(function(g) {
-              g.querySelectorAll('tr[data-paper]').forEach(function(r) { seen.add(r.dataset.paper); });
-            });
-            const total = seen.size;
+            const rows = document.querySelectorAll('tr[data-tags]');
+            const total = rows.length;
             document.querySelectorAll('.tag-btn').forEach(function(btn) {
               const tag = btn.dataset.tag;
-              let count = total;
-              if (tag !== 'all') {
-                const group = document.querySelector('.pub-group[data-group="' + tag + '"]');
-                count = group ? group.querySelectorAll('tr[data-paper]').length : 0;
-              }
+              const count = tag === 'all' ? total
+                : Array.from(rows).filter(r => r.dataset.tags.split(',').includes(tag)).length;
               btn.insertAdjacentHTML('beforeend', ' <span class="tag-count">(' + count + ')</span>');
             });
           });
@@ -612,9 +569,14 @@
 
           function activateTag(tag) {
             document.querySelectorAll('.tag-btn').forEach(b => b.classList.toggle('active', b.dataset.tag === tag));
-            document.querySelectorAll('.pub-group').forEach(function(group) {
-              group.style.display = (tag === 'all' || group.dataset.group === tag) ? '' : 'none';
+            document.querySelectorAll('tr[data-tags]').forEach(function(row) {
+              row.style.display = (tag === 'all' || row.dataset.tags.split(',').includes(tag)) ? '' : 'none';
             });
+            const btn = document.querySelector('.tag-btn[data-tag="' + tag + '"]');
+            const desc = document.getElementById('pubDesc');
+            const text = (tag !== 'all' && btn) ? (btn.dataset.desc || '') : '';
+            desc.textContent = text;
+            desc.style.display = text ? '' : 'none';
           }
 
           function copyText(text, event) {
